@@ -20,4 +20,13 @@ Let's say you want to add a new method for finding ones IP address as a standalo
 <img width="579" alt="image" src="https://github.com/user-attachments/assets/2cf25853-9bcd-42a0-a497-8a16afa2e471" />
 
 
-## Then in clientside code, you'll need to include it in the init
+## Then in clientside code, you'll need to include it in the file used to initialize and import the SDK
+
+By clientside code we are referring to the customer using our SDK. 
+
+If you are a developer at Lucia protocol, you would use the react-ecommerce sandbox Repo to test changes against a live site
+
+<img width="603" alt="image" src="https://github.com/user-attachments/assets/503b7bee-384f-4c6a-aa84-275513327ccf" />
+
+
+See lines 29 to 31
