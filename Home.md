@@ -30,3 +30,10 @@ If you are a developer at Lucia protocol, you would use the react-ecommerce sand
 
 
 See lines 29 to 31
+
+
+## Misc
+
+- WUSYWIG: Wix, Tilda
+
+Needs to be tested against
